@@ -41,8 +41,8 @@ export default function ResultsPage() {
         <CardContent className="space-y-6">
           <p className="text-lg text-muted-foreground">{agent.dialogueSummary}</p>
           <div className="space-y-4 pt-4">
-            <div className="relative h-10">
-              <span className="absolute left-1/2 -translate-x-1/2 -top-12 text-5xl font-bold font-headline text-primary-foreground transition-all duration-500" style={{top: `${100 - progress}%`}}>{progress}%</span>
+            <div className="relative h-12 mb-4">
+              <span className="absolute left-1/2 -translate-x-1/2 -top-8 text-5xl font-bold font-headline text-primary-foreground transition-all duration-500">{progress}%</span>
             </div>
              <Progress value={progress} className="h-4 transition-all duration-1000 ease-out bg-gradient-to-r from-green-500 to-blue-500" />
             <p className="font-bold text-xl text-primary-foreground">
