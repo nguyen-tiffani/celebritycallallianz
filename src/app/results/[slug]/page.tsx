@@ -45,7 +45,7 @@ export default function ResultsPage() {
             <div className="relative h-16 mb-4 flex items-center justify-center">
               <span className="text-5xl font-bold font-headline text-foreground transition-all duration-500">{progress}%</span>
             </div>
-             <Progress value={progress} className="h-4 transition-all duration-1000 ease-out bg-gradient-to-r from-green-400 to-cyan-400" />
+             <Progress value={progress} className="h-4 transition-all duration-1000 ease-out bg-gradient-to-r from-primary to-cyan-400" />
             <p className="font-bold text-xl text-card-foreground">
               Bill Gates <span className="text-primary font-code">(INTJ)</span> & {agent.name} <span className="text-primary font-code">({agent.mbti})</span>
             </p>

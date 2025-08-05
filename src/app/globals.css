@@ -10,8 +10,8 @@
     --card-foreground: 224 25% 10%; /* #13151a */
     --popover: 0 0% 100%; /* #ffffff */
     --popover-foreground: 224 25% 10%; /* #13151a */
-    --primary: 180 80% 45%; /* #14e0e0 */
-    --primary-foreground: 224 25% 10%; /* #13151a */
+    --primary: 216 100% 25%; /* #003781 */
+    --primary-foreground: 0 0% 100%;
     --secondary: 220 20% 92%; /* #e3e7ed */
     --secondary-foreground: 224 25% 10%; /* #13151a */
     --muted: 220 20% 92%; /* #e3e7ed */
@@ -22,7 +22,7 @@
     --destructive-foreground: 0 0% 98%;
     --border: 220 20% 88%; /* #d9dde4 */
     --input: 220 20% 88%; /* #d9dde4 */
-    --ring: 180 80% 45%; /* #14e0e0 */
+    --ring: 216 100% 25%; /* #003781 */
     --radius: 0.8rem;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
