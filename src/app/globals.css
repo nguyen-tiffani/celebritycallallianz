@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 222 47% 11%; /* #0d1117 */
-    --foreground: 212 28% 91%; /* #e6edf3 */
-    --card: 220 22% 14%; /* #161b22 */
-    --card-foreground: 212 28% 91%; /* #e6edf3 */
-    --popover: 222 47% 11%; /* #0d1117 */
-    --popover-foreground: 212 28% 91%; /* #e6edf3 */
-    --primary: 239 84% 68%; /* #6366f1 */
-    --primary-foreground: 212 28% 91%; /* #e6edf3 */
-    --secondary: 218 19% 20%; /* #2a313c */
-    --secondary-foreground: 212 28% 91%; /* #e6edf3 */
-    --muted: 218 19% 20%; /* #2a313c */
-    --muted-foreground: 215 14% 52%; /* #7d8590 */
-    --accent: 262 90% 65%; /* #a855f7 */
-    --accent-foreground: 212 28% 91%; /* #e6edf3 */
+    --background: 220 30% 96%; /* #f2f5f9 */
+    --foreground: 224 25% 10%; /* #13151a */
+    --card: 0 0% 100%; /* #ffffff */
+    --card-foreground: 224 25% 10%; /* #13151a */
+    --popover: 0 0% 100%; /* #ffffff */
+    --popover-foreground: 224 25% 10%; /* #13151a */
+    --primary: 180 80% 45%; /* #14e0e0 */
+    --primary-foreground: 224 25% 10%; /* #13151a */
+    --secondary: 220 20% 92%; /* #e3e7ed */
+    --secondary-foreground: 224 25% 10%; /* #13151a */
+    --muted: 220 20% 92%; /* #e3e7ed */
+    --muted-foreground: 220 10% 45%; /* #6b7280 */
+    --accent: 217 91% 60%; /* #3b82f6 */
+    --accent-foreground: 0 0% 100%; /* #ffffff */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 217 14% 30%; /* #444c56 */
-    --input: 217 14% 30%; /* #444c56 */
-    --ring: 239 84% 68%; /* #6366f1 */
+    --border: 220 20% 88%; /* #d9dde4 */
+    --input: 220 20% 88%; /* #d9dde4 */
+    --ring: 180 80% 45%; /* #14e0e0 */
     --radius: 0.8rem;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;

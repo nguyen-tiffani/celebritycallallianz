@@ -41,20 +41,20 @@ export default function ResultsPage() {
         <CardContent className="space-y-6">
           <p className="text-lg text-muted-foreground">{agent.dialogueSummary}</p>
           <div className="space-y-4 pt-4">
-            <div className="relative h-12 mb-4">
-              <span className="absolute left-1/2 -translate-x-1/2 -top-8 text-5xl font-bold font-headline text-primary-foreground transition-all duration-500">{progress}%</span>
+            <div className="relative h-16 mb-4 flex items-center justify-center">
+              <span className="text-5xl font-bold font-headline text-foreground transition-all duration-500">{progress}%</span>
             </div>
-             <Progress value={progress} className="h-4 transition-all duration-1000 ease-out bg-gradient-to-r from-green-500 to-blue-500" />
-            <p className="font-bold text-xl text-primary-foreground">
+             <Progress value={progress} className="h-4 transition-all duration-1000 ease-out bg-gradient-to-r from-green-400 to-cyan-400" />
+            <p className="font-bold text-xl text-card-foreground">
               Bill Gates <span className="text-primary font-code">(INTJ)</span> & {agent.name} <span className="text-primary font-code">({agent.mbti})</span>
             </p>
           </div>
           <div className="pt-6 space-y-4">
             <div>
-              <p className="text-xl text-primary-foreground font-semibold">
+              <p className="text-xl text-card-foreground font-semibold">
                 You will receive a small gift.
               </p>
-              <p className="text-xl text-primary-foreground font-semibold">
+              <p className="text-xl text-card-foreground font-semibold">
                 Thank you for your participation. 🎁
               </p>
             </div>
