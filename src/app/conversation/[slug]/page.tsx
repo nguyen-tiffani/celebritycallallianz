@@ -53,7 +53,7 @@ export default function ConversationPage() {
     return (
       <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-transparent">
         <p>Agent not found.</p>
-        <Link href="/choose-celerity" passHref>
+        <Link href="/choose-Celebrity" passHref>
             <Button>Go Back</Button>
         </Link>
       </main>
@@ -87,24 +87,24 @@ export default function ConversationPage() {
         <ScrollArea className="flex-1" ref={scrollAreaRef}>
           <div className="p-6 space-y-6">
             {dialogue.map((msg, index) => (
-              <div key={index} className={`flex items-end gap-3 ${msg.speaker === 'Celerity' ? 'justify-end' : 'justify-start'}`}>
+              <div key={index} className={`flex items-end gap-3 ${msg.speaker === 'Celebrity' ? 'justify-end' : 'justify-start'}`}>
                 {msg.speaker === 'Bill Gates' && (
                   <Image src={getAvatar(msg.speaker)} alt={msg.speaker} width={32} height={32} className="rounded-full self-start" data-ai-hint={getAvatarHint(msg.speaker)} />
                 )}
                 <div className={`max-w-[80%] rounded-2xl p-3 ${
-                    msg.speaker === 'Celerity'
+                    msg.speaker === 'Celebrity'
                       ? 'bg-primary text-primary-foreground rounded-br-none'
                       : 'bg-secondary text-secondary-foreground rounded-bl-none'
                   }`}>
                   <p>{msg.text}</p>
                 </div>
-                {msg.speaker === 'Celerity' && (
+                {msg.speaker === 'Celebrity' && (
                   <Image src={getAvatar(msg.speaker)} alt={msg.speaker} width={32} height={32} className="rounded-full self-start" data-ai-hint={getAvatarHint(msg.speaker)} />
                 )}
               </div>
             ))}
             {isTyping && currentIndex < agent.dialogue.length && (
-               <div className={`flex items-end gap-3 ${agent.dialogue[currentIndex].speaker === 'Celerity' ? 'justify-end' : 'justify-start'}`}>
+               <div className={`flex items-end gap-3 ${agent.dialogue[currentIndex].speaker === 'Celebrity' ? 'justify-end' : 'justify-start'}`}>
                   {agent.dialogue[currentIndex].speaker === 'Bill Gates' && <Image src={getAvatar(agent.dialogue[currentIndex].speaker)} alt="typing" width={32} height={32} className="rounded-full" data-ai-hint={getAvatarHint(agent.dialogue[currentIndex].speaker)} />}
                   <div className="max-w-md rounded-2xl p-3 bg-secondary">
                     <div className="flex items-center space-x-1.5">
@@ -113,7 +113,7 @@ export default function ConversationPage() {
                         <span className="w-2 h-2 bg-muted-foreground rounded-full animate-bounce"></span>
                     </div>
                   </div>
-                   {agent.dialogue[currentIndex].speaker === 'Celerity' && <Image src={getAvatar(agent.dialogue[currentIndex].speaker)} alt="typing" width={32} height={32} className="rounded-full" data-ai-hint={getAvatarHint(agent.dialogue[currentIndex].speaker)} />}
+                   {agent.dialogue[currentIndex].speaker === 'Celebrity' && <Image src={getAvatar(agent.dialogue[currentIndex].speaker)} alt="typing" width={32} height={32} className="rounded-full" data-ai-hint={getAvatarHint(agent.dialogue[currentIndex].speaker)} />}
                </div>
             )}
           </div>

@@ -12,7 +12,7 @@ const steps = [
   {
     icon: <Bot className="h-8 w-8 text-primary" />,
     title: 'Choose Your AI Agent',
-    description: 'Pick your favorite “Celerity” personality based on MBTI. Each one brings a unique vibe and communication style.',
+    description: 'Pick your favorite “Celebrity” personality based on MBTI. Each one brings a unique vibe and communication style.',
   },
   {
     icon: <Sparkles className="h-8 w-8 text-primary" />,

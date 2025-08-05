@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { agents } from '@/lib/agents';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
-export default function ChooseCelerity() {
+export default function ChooseCelebrity() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-transparent">
       <div className="w-full max-w-5xl space-y-12">

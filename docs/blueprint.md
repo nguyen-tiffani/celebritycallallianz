@@ -1,4 +1,4 @@
-# **App Name**: Celerity Call Centre by Allianz
+# **App Name**: Celebrity Call Centre by Allianz
 
 ## Core Features:
 
@@ -6,7 +6,7 @@
 - Instructions Page: Instructional 'How to Play' page detailing the steps with engaging descriptions.
 - Incoming Call Simulation: Simulated incoming call interface with an animated ringing phone and a 'Pick Up' button.
 - AI Agent Selection: AI agent selection interface where users choose an agent based on MBTI type. AI agents available: Michael Jackson, Angelina Jolie, Cristiano Ronaldo, Brad Pitt
-- AI-to-AI Conversation: Simulated AI-to-AI conversation with pre-written dialogues between Bill Gates (INTJ) and the selected Celerity agent, based on MBTI matchups. Each dialogue lasts 30 seconds and results in the generation of a percentage compatibility score.
+- AI-to-AI Conversation: Simulated AI-to-AI conversation with pre-written dialogues between Bill Gates (INTJ) and the selected Celebrity agent, based on MBTI matchups. Each dialogue lasts 30 seconds and results in the generation of a percentage compatibility score.
 - Compatibility Results: Display the calculated MBTI compatibility results after the call. The result should be in the form of a compatibility percentage between the two selected types.
 
 ## Style Guidelines:

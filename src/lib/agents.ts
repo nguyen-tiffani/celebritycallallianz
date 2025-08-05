@@ -6,7 +6,7 @@ export interface Agent {
   avatarUrl: string;
   avatarHint: string;
   dialogueSummary: string;
-  dialogue: { speaker: 'Bill Gates' | 'Celerity'; text: string }[];
+  dialogue: { speaker: 'Bill Gates' | 'Celebrity'; text: string }[];
   compatibility: number;
 }
 
@@ -20,9 +20,9 @@ export const agents: Agent[] = [
     dialogueSummary: 'Vision meets emotion — logic-driven planner challenges the artist’s free spirit.',
     dialogue: [
       { speaker: 'Bill Gates', text: "Michael, your 'Thriller' album was a masterclass in project management. The logistics must have been staggering." },
-      { speaker: 'Celerity', text: "Thank you, Bill. It wasn't about logistics for me; it was about the feeling, the magic. Did you feel it?" },
+      { speaker: 'Celebrity', text: "Thank you, Bill. It wasn't about logistics for me; it was about the feeling, the magic. Did you feel it?" },
       { speaker: 'Bill Gates', text: "I analyzed the market penetration and its impact on MTV's viewership. The data was undeniable. A paradigm shift." },
-      { speaker: 'Celerity', text: "But the art... the dance... it was a story from my soul. You can't quantify a soul, can you?" },
+      { speaker: 'Celebrity', text: "But the art... the dance... it was a story from my soul. You can't quantify a soul, can you?" },
       { speaker: 'Bill Gates', text: 'An interesting variable. We should model its potential impact on future creative-economy platforms.' },
     ],
     compatibility: 68,
@@ -36,9 +36,9 @@ export const agents: Agent[] = [
     dialogueSummary: 'Two INTJs strategize — synergy or silent rivalry?',
     dialogue: [
       { speaker: 'Bill Gates', text: 'Angelina. Your humanitarian work shows a clear strategic vision. What is your five-year plan for global impact?' },
-      { speaker: 'Celerity', text: 'The plan is multi-faceted, Bill. Phase one targets systemic inefficiencies in aid distribution. Phase two scales successful models.' },
+      { speaker: 'Celebrity', text: 'The plan is multi-faceted, Bill. Phase one targets systemic inefficiencies in aid distribution. Phase two scales successful models.' },
       { speaker: 'Bill Gates', text: 'Precisely. Data-driven philanthropy. Have you considered blockchain for supply chain transparency?' },
-      { speaker: 'Celerity', text: "It's already in my Q3 implementation roadmap. The potential for disruption is... optimal." },
+      { speaker: 'Celebrity', text: "It's already in my Q3 implementation roadmap. The potential for disruption is... optimal." },
       { speaker: 'Bill Gates', text: 'Optimal. I concur.' },
     ],
     compatibility: 92,
@@ -52,9 +52,9 @@ export const agents: Agent[] = [
     dialogueSummary: 'Structured thought vs bold action — sparks fly.',
     dialogue: [
         { speaker: 'Bill Gates', text: 'Cristiano, your career trajectory is a fascinating dataset. The optimization of physical performance...' },
-        { speaker: 'Celerity', text: 'I just play, my friend. See the goal, take the shot. Why overthink it? Siuuu!' },
+        { speaker: 'Celebrity', text: 'I just play, my friend. See the goal, take the shot. Why overthink it? Siuuu!' },
         { speaker: 'Bill Gates', text: 'But the preparation, the diet, the training algorithms. There must be a system in place to ensure peak performance.' },
-        { speaker: 'Celerity', text: 'The system is here, in my head and in my feet. I see the moment, I seize it. You think, I do.' },
+        { speaker: 'Celebrity', text: 'The system is here, in my head and in my feet. I see the moment, I seize it. You think, I do.' },
         { speaker: 'Bill Gates', text: 'A high-risk, high-reward approach. Statistically volatile, but the results... are impressive. I must admit.' },
     ],
     compatibility: 75,
@@ -68,9 +68,9 @@ export const agents: Agent[] = [
     dialogueSummary: 'Logic vs values — a debate on ideals and innovation.',
     dialogue: [
       { speaker: 'Bill Gates', text: 'Brad, your production company, Plan B, has backed some... unconventional films. The ROI must be hard to predict.' },
-      { speaker: 'Celerity', text: "It's not about ROI, Bill. It's about the story. Does it reflect a truth? Does it make people feel something authentic?" },
+      { speaker: 'Celebrity', text: "It's not about ROI, Bill. It's about the story. Does it reflect a truth? Does it make people feel something authentic?" },
       { speaker: 'Bill Gates', text: "Authenticity is a difficult metric to quantify. I prefer scalable solutions to global problems, like eradicating malaria." },
-      { speaker: 'Celerity', text: "And that's incredible. But stories can change hearts, and changed hearts can change the world in ways a spreadsheet can't." },
+      { speaker: 'Celebrity', text: "And that's incredible. But stories can change hearts, and changed hearts can change the world in ways a spreadsheet can't." },
       { speaker: 'Bill Gates', text: 'A qualitative argument. Perhaps we can A/B test this hypothesis.' },
     ],
     compatibility: 55,

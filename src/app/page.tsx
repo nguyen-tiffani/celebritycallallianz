@@ -8,7 +8,7 @@ export default function WelcomePage() {
       <div className="flex flex-col items-center justify-center space-y-12">
         <div className="space-y-4">
           <h1 className="text-5xl md:text-7xl font-bold font-headline text-primary-foreground animate-fade-in-down">
-            Welcome to Celerity Call Centre
+            Welcome to Celebrity Call Centre
           </h1>
           <p className="text-2xl md:text-3xl font-headline text-primary">by Allianz</p>
           <p className="text-lg text-muted-foreground pt-4 animate-fade-in-up [animation-delay:200ms]">Powered by Pand.ai</p>

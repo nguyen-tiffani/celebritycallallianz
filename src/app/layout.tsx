@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Celerity Call Centre by Allianz',
+  title: 'Celebrity Call Centre by Allianz',
   description: 'An interactive AI-powered call center experience.',
 };
 

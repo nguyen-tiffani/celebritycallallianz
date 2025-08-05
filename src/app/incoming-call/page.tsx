@@ -25,7 +25,7 @@ export default function IncomingCall() {
         </div>
         
         <div className="relative z-10 pt-8 flex flex-col items-center space-y-2">
-            <Link href="/choose-celerity" passHref>
+            <Link href="/choose-Celebrity" passHref>
               <Button size="lg" className="group rounded-full w-20 h-20 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/30 hover:scale-110 transition-transform duration-300">
                   <Phone className="h-8 w-8 text-primary-foreground" />
               </Button>
