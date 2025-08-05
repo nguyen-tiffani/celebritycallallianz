@@ -6,6 +6,9 @@ import { Confetti } from '@/components/Confetti';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
+import { RefreshCw } from 'lucide-react';
 
 export default function ResultsPage() {
   const params = useParams();
@@ -46,13 +49,21 @@ export default function ResultsPage() {
               Bill Gates <span className="text-primary font-code">(INTJ)</span> & {agent.name} <span className="text-primary font-code">({agent.mbti})</span>
             </p>
           </div>
-          <div className="pt-6">
-            <p className="text-xl text-primary-foreground font-semibold">
-              You will receive a small gift.
-            </p>
-            <p className="text-xl text-primary-foreground font-semibold">
-              Thank you for your participation. 🎁
-            </p>
+          <div className="pt-6 space-y-4">
+            <div>
+              <p className="text-xl text-primary-foreground font-semibold">
+                You will receive a small gift.
+              </p>
+              <p className="text-xl text-primary-foreground font-semibold">
+                Thank you for your participation. 🎁
+              </p>
+            </div>
+            <Link href="/" passHref>
+              <Button size="lg" variant="outline" className="group">
+                <RefreshCw className="mr-2 h-5 w-5 transition-transform duration-500 group-hover:rotate-180" />
+                Replay
+              </Button>
+            </Link>
           </div>
         </CardContent>
       </Card>
