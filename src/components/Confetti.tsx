@@ -12,7 +12,7 @@ const ConfettiPiece = memo(function ConfettiPiece({ id }: { id: number }) {
     const randomScale = Math.random() * 0.5 + 0.5;
     const randomDelay = Math.random() * 2.5;
     const randomDuration = Math.random() * 3 + 3;
-    const colors = ['#29ABE2', '#FF4081', '#f0f0f0', '#FBB03B'];
+    const colors = ['#f0f', '#0ff', '#ff0', '#f00', '#0f0'];
     const randomColor = colors[Math.floor(Math.random() * colors.length)];
 
     setStyle({
