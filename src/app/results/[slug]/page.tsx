@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useParams } from 'next/navigation';
@@ -58,12 +59,14 @@ export default function ResultsPage() {
                 Thank you for your participation. 🎁
               </p>
             </div>
-            <Link href="/" passHref>
-              <Button size="lg" variant="outline" className="group">
-                <RefreshCw className="mr-2 h-5 w-5 transition-transform duration-500 group-hover:rotate-180" />
-                Replay
-              </Button>
-            </Link>
+            <div className="pt-4">
+              <Link href="/" passHref>
+                <Button size="lg" variant="outline" className="group">
+                  <RefreshCw className="mr-2 h-5 w-5 transition-transform duration-500 group-hover:rotate-180" />
+                  Replay
+                </Button>
+              </Link>
+            </div>
           </div>
         </CardContent>
       </Card>
