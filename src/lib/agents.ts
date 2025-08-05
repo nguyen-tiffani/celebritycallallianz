@@ -14,7 +14,7 @@ export const agents: Agent[] = [
     slug: 'michael-jackson',
     name: 'Michael Jackson',
     mbti: 'ISFP',
-    avatarUrl: 'https://placehold.co/250x250.png',
+    avatarUrl: '/images/avatars/mj.jpeg',
     avatarHint: 'Michael Jackson',
     dialogueSummary: 'Vision meets emotion — logic-driven planner challenges the artist’s free spirit.',
     dialogue: [
@@ -30,7 +30,7 @@ export const agents: Agent[] = [
     slug: 'angelina-jolie',
     name: 'Angelina Jolie',
     mbti: 'INTJ',
-    avatarUrl: 'https://placehold.co/250x250.png',
+    avatarUrl: '/images/avatars/angel.jpeg',
     avatarHint: 'Angelina Jolie',
     dialogueSummary: 'Two INTJs strategize — synergy or silent rivalry?',
     dialogue: [
@@ -46,7 +46,7 @@ export const agents: Agent[] = [
     slug: 'cristiano-ronaldo',
     name: 'Cristiano Ronaldo',
     mbti: 'ESTP',
-    avatarUrl: 'https://placehold.co/250x250.png',
+    avatarUrl: '/images/avatars/ronaldo.jpeg',
     avatarHint: 'Cristiano Ronaldo',
     dialogueSummary: 'Structured thought vs bold action — sparks fly.',
     dialogue: [
@@ -62,7 +62,7 @@ export const agents: Agent[] = [
     slug: 'brad-pitt',
     name: 'Brad Pitt',
     mbti: 'INFP',
-    avatarUrl: 'https://placehold.co/250x250.png',
+    avatarUrl: '/images/avatars/brad-pit.jpeg',
     avatarHint: 'Brad Pitt',
     dialogueSummary: 'Logic vs values — a debate on ideals and innovation.',
     dialogue: [
