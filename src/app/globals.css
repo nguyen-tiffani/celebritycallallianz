@@ -11,13 +11,13 @@
     --popover: 0 0% 100%; /* #ffffff */
     --popover-foreground: 224 25% 10%; /* #13151a */
     --primary: 216 100% 25%; /* #003781 */
-    --primary-foreground: 0 0% 100%;
+    --primary-foreground: 220 20% 74%; /* #AEBECD */
     --secondary: 220 20% 92%; /* #e3e7ed */
     --secondary-foreground: 224 25% 10%; /* #13151a */
     --muted: 220 20% 92%; /* #e3e7ed */
     --muted-foreground: 220 10% 45%; /* #6b7280 */
     --accent: 217 91% 60%; /* #3b82f6 */
-    --accent-foreground: 0 0% 100%; /* #ffffff */
+    --accent-foreground: 220 20% 74%; /* #AEBECD */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 220 20% 88%; /* #d9dde4 */
