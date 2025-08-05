@@ -26,14 +26,14 @@ export default function ResultsPage() {
 
   if (!agent) {
     return (
-      <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-background">
+      <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-transparent">
         <p>Result not found.</p>
       </main>
     );
   }
 
   return (
-    <main className="relative flex min-h-screen flex-col items-center justify-center p-8 bg-background overflow-hidden">
+    <main className="relative flex min-h-screen flex-col items-center justify-center p-8 bg-transparent overflow-hidden">
       <Confetti />
       <Card className="w-full max-w-md text-center bg-card/80 backdrop-blur-sm z-10 shadow-2xl border-primary/30 animate-fade-in-up">
         <CardHeader>

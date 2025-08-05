@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react';
 
 export default function WelcomePage() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-8 text-center bg-background">
+    <main className="flex min-h-screen flex-col items-center justify-center p-8 text-center bg-transparent">
       <div className="flex flex-col items-center justify-center space-y-12">
         <div className="space-y-4">
           <h1 className="text-5xl md:text-7xl font-bold font-headline text-primary-foreground animate-fade-in-down">

@@ -51,7 +51,7 @@ export default function ConversationPage() {
   
   if (!agent) {
     return (
-      <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-background">
+      <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-transparent">
         <p>Agent not found.</p>
         <Link href="/choose-celerity" passHref>
             <Button>Go Back</Button>
@@ -64,7 +64,7 @@ export default function ConversationPage() {
   const getAvatarHint = (speaker: string) => speaker === 'Bill Gates' ? billGates.avatarHint : agent.avatarHint;
   
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-4 sm:p-8 bg-background">
+    <main className="flex min-h-screen flex-col items-center justify-center p-4 sm:p-8 bg-transparent">
       <Card className="w-full max-w-2xl h-[90vh] sm:h-[80vh] flex flex-col shadow-2xl border-primary/20 bg-card">
         <div className="flex items-center justify-between p-4 border-b border-border">
           <div className="flex items-center gap-3">

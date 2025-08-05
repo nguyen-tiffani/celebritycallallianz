@@ -7,7 +7,7 @@ import { billGates } from '@/lib/agents';
 
 export default function IncomingCall() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-background text-center">
+    <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-transparent text-center">
       <div className="relative flex flex-col items-center justify-center space-y-8 rounded-2xl bg-card p-12 shadow-2xl border border-primary/20">
         
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">

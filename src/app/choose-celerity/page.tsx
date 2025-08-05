@@ -5,7 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function ChooseCelerity() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-background">
+    <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-transparent">
       <div className="w-full max-w-5xl space-y-12">
         <h1 className="text-4xl md:text-5xl font-bold font-headline text-center text-primary-foreground">
           Choose Your Celebrity Call Companion

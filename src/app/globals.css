@@ -37,9 +37,25 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
+    background: hsl(var(--background));
+    background-size: 200% 200%;
+    animation: futuristic-bg 30s ease infinite;
   }
 }
+
+@keyframes futuristic-bg {
+  0% {
+    background-image: radial-gradient(circle at 0% 0%, hsl(220, 30%, 98%) 0%, hsl(var(--background)) 50%);
+  }
+  50% {
+    background-image: radial-gradient(circle at 100% 100%, hsl(220, 30%, 98%) 0%, hsl(var(--background)) 50%);
+  }
+  100% {
+    background-image: radial-gradient(circle at 0% 0%, hsl(220, 30%, 98%) 0%, hsl(var(--background)) 50%);
+  }
+}
+
 
 @keyframes fall {
   to {
