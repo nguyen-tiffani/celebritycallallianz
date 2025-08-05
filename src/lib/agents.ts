@@ -1,3 +1,4 @@
+
 export interface Agent {
   slug: string;
   name: string;
@@ -81,6 +82,6 @@ export const getAgentBySlug = (slug: string) => agents.find((agent) => agent.slu
 export const billGates = {
   name: 'Bill Gates',
   mbti: 'INTJ',
-  avatarUrl: 'https://placehold.co/100x100.png',
-  avatarHint: 'man portrait',
+  avatarUrl: '/images/avatars/bg.jpeg',
+  avatarHint: 'Bill Gates',
 };
