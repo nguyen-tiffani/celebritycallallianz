@@ -8,7 +8,7 @@ export default function ChooseCelerity() {
     <main className="flex min-h-screen flex-col items-center justify-center p-8 bg-background">
       <div className="w-full max-w-5xl space-y-12">
         <h1 className="text-4xl md:text-5xl font-bold font-headline text-center text-primary-foreground">
-          Pick Your Celerity
+          Choose your AI agent to answer the call
         </h1>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {agents.map((agent) => (
