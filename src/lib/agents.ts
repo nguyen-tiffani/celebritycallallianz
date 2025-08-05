@@ -15,7 +15,7 @@ export const agents: Agent[] = [
     name: 'Michael Jackson',
     mbti: 'ISFP',
     avatarUrl: 'https://placehold.co/250x250.png',
-    avatarHint: 'pop star male',
+    avatarHint: 'Michael Jackson',
     dialogueSummary: 'Vision meets emotion — logic-driven planner challenges the artist’s free spirit.',
     dialogue: [
       { speaker: 'Bill Gates', text: "Michael, your 'Thriller' album was a masterclass in project management. The logistics must have been staggering." },
@@ -31,7 +31,7 @@ export const agents: Agent[] = [
     name: 'Angelina Jolie',
     mbti: 'INTJ',
     avatarUrl: 'https://placehold.co/250x250.png',
-    avatarHint: 'actress portrait',
+    avatarHint: 'Angelina Jolie',
     dialogueSummary: 'Two INTJs strategize — synergy or silent rivalry?',
     dialogue: [
       { speaker: 'Bill Gates', text: 'Angelina. Your humanitarian work shows a clear strategic vision. What is your five-year plan for global impact?' },
@@ -47,7 +47,7 @@ export const agents: Agent[] = [
     name: 'Cristiano Ronaldo',
     mbti: 'ESTP',
     avatarUrl: 'https://placehold.co/250x250.png',
-    avatarHint: 'football player male',
+    avatarHint: 'Cristiano Ronaldo',
     dialogueSummary: 'Structured thought vs bold action — sparks fly.',
     dialogue: [
         { speaker: 'Bill Gates', text: 'Cristiano, your career trajectory is a fascinating dataset. The optimization of physical performance...' },
@@ -63,7 +63,7 @@ export const agents: Agent[] = [
     name: 'Brad Pitt',
     mbti: 'INFP',
     avatarUrl: 'https://placehold.co/250x250.png',
-    avatarHint: 'actor portrait',
+    avatarHint: 'Brad Pitt',
     dialogueSummary: 'Logic vs values — a debate on ideals and innovation.',
     dialogue: [
       { speaker: 'Bill Gates', text: 'Brad, your production company, Plan B, has backed some... unconventional films. The ROI must be hard to predict.' },
